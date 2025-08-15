@@ -1,0 +1,8 @@
+fastapi==0.116.1
+python-dotenv
+cryptography
+pydantic
+uvicorn
+sqlalchemy
+aiomysql
+python-dotenv
